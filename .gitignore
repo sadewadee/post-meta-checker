@@ -1,0 +1,26 @@
+# Ignore everything
+*
+
+# But not these files...
+!.gitignore
+!post-meta-checker.php
+!README.md
+
+# Ignore directories
+assets/
+languages/
+
+# Ignore specific files
+CHANGELOG.md
+BUGFOUND.md
+*.zip
+*.log
+*.tmp
+
+# IDE and system files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
