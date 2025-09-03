@@ -9,6 +9,7 @@
 # Ignore directories
 assets/
 languages/
+docs/
 
 # Ignore specific files
 CHANGELOG.md
